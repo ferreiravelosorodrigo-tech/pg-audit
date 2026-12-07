@@ -1,0 +1,21 @@
+[project]
+name = "pg-audit"
+version = "0.1.0"
+description = "Auditoria somente leitura de seguranca e confiabilidade do PostgreSQL (ISO/IEC 27002)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["psycopg2-binary>=2.9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+pg-audit = "pg_audit.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pg_audit"]
